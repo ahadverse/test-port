@@ -1,0 +1,235 @@
+[
+  {
+    "category": "Programming Languages",
+    "skills": [
+      {
+        "name": "JavaScript",
+        "desc": "Building dynamic, event-driven, and scalable web applications"
+      },
+      {
+        "name": "TypeScript",
+        "desc": "Writing type-safe, maintainable, and large-scale JavaScript applications"
+      },
+      {
+        "name": "Python",
+        "desc": "Data processing, scripting, automation, and backend development"
+      }
+    ]
+  },
+  {
+    "category": "Backend Development",
+    "skills": [
+      {
+        "name": "Node.js",
+        "desc": "High-performance server-side applications with non-blocking architecture"
+      },
+      {
+        "name": "Express.js",
+        "desc": "Lightweight and flexible RESTful API development"
+      },
+      {
+        "name": "NestJS",
+        "desc": "Scalable, modular backend architecture using enterprise design patterns"
+      }
+    ]
+  },
+  {
+    "category": "Frontend Development",
+    "skills": [
+      {
+        "name": "React",
+        "desc": "Component-based UI development with modern hooks and state management"
+      },
+      {
+        "name": "Next.js",
+        "desc": "Server-side rendering and performance-optimized React applications"
+      }
+    ]
+  },
+  {
+    "category": "Version Control & Collaboration",
+    "skills": [
+      {
+        "name": "Git",
+        "desc": "Distributed version control and collaborative development"
+      },
+      {
+        "name": "GitHub",
+        "desc": "Code collaboration, pull requests, and workflow management"
+      }
+    ]
+  },
+  {
+    "category": "Testing & Quality Assurance",
+    "skills": [
+      {
+        "name": "Jest",
+        "desc": "Unit and integration testing for JavaScript and TypeScript applications"
+      },
+      { "name": "Supertest", "desc": "API testing and request validation" },
+      {
+        "name": "Unit Testing",
+        "desc": "Ensuring code reliability through isolated test cases"
+      },
+      {
+        "name": "E2E Testing",
+        "desc": "End-to-end testing for real-world application workflows"
+      }
+    ]
+  },
+  {
+    "category": "Databases & Storage",
+    "skills": [
+      {
+        "name": "SQL",
+        "desc": "Relational database design and complex query optimization"
+      },
+      {
+        "name": "MySQL",
+        "desc": "Structured data management for transactional systems"
+      },
+      {
+        "name": "PostgreSQL",
+        "desc": "Advanced relational database with strong data integrity"
+      },
+      {
+        "name": "NoSQL",
+        "desc": "Schema-less data storage for high-scalability systems"
+      },
+      {
+        "name": "MongoDB",
+        "desc": "Document-oriented database for flexible data models"
+      }
+    ]
+  },
+  {
+    "category": "Real-Time & Messaging",
+    "skills": [
+      {
+        "name": "Socket.IO",
+        "desc": "Real-time communication for live applications"
+      },
+      {
+        "name": "RabbitMQ",
+        "desc": "Message-based communication for distributed systems"
+      },
+      { "name": "BullMQ", "desc": "Background job processing and task queues" }
+    ]
+  },
+  {
+    "category": "DevOps & Cloud",
+    "skills": [
+      {
+        "name": "Docker",
+        "desc": "Containerized application development and deployment"
+      },
+      {
+        "name": "AWS",
+        "desc": "Cloud infrastructure, deployment, and scalability solutions"
+      },
+      {
+        "name": "CI/CD",
+        "desc": "Automated build, test, and deployment pipelines"
+      },
+      {
+        "name": "GitHub Actions",
+        "desc": "Continuous integration and workflow automation"
+      },
+      {
+        "name": "Jenkins",
+        "desc": "Pipeline-driven automation for deployments and testing"
+      },
+      {
+        "name": "Nginx",
+        "desc": "Reverse proxy, load balancing, and web server configuration"
+      },
+      {
+        "name": "Deployment",
+        "desc": "Production-ready application deployment strategies"
+      }
+    ]
+  },
+  {
+    "category": "APIs & Architecture",
+    "skills": [
+      {
+        "name": "REST API",
+        "desc": "Designing secure and scalable RESTful services"
+      },
+      {
+        "name": "Background Tasks",
+        "desc": "Asynchronous task execution and job scheduling"
+      }
+    ]
+  },
+  {
+    "category": "ORM & Database Tools",
+    "skills": [
+      { "name": "Sequelize", "desc": "ORM for SQL-based databases" },
+      {
+        "name": "TypeORM",
+        "desc": "Object-relational mapping with TypeScript support"
+      },
+      {
+        "name": "Prisma",
+        "desc": "Type-safe database access and schema management"
+      },
+      {
+        "name": "Knex.js",
+        "desc": "SQL query builder for flexible database interactions"
+      },
+      { "name": "Mongoose", "desc": "Schema-based MongoDB data modeling" }
+    ]
+  },
+  {
+    "category": "Caching & Search",
+    "skills": [
+      {
+        "name": "Redis",
+        "desc": "In-memory caching and performance optimization"
+      },
+      {
+        "name": "Elasticsearch",
+        "desc": "Full-text search and analytics engine"
+      }
+    ]
+  },
+  {
+    "category": "State Management",
+    "skills": [
+      {
+        "name": "Redux",
+        "desc": "Predictable and centralized state management for frontend applications"
+      },
+      {
+        "name": "Redux-Saga",
+        "desc": "Handling complex asynchronous logic and side effects in Redux"
+      },
+      {
+        "name": "React Query",
+        "desc": "Server-state management with efficient caching, synchronization, and background updates"
+      },
+      {
+        "name": "RTK Query",
+        "desc": "Data fetching and caching built on Redux Toolkit for scalable API management"
+      }
+    ]
+  },
+  {
+    "category": "UI & Styling",
+    "skills": [
+      { "name": "HTML", "desc": "Semantic and accessible web markup" },
+      { "name": "CSS", "desc": "Responsive and modern web styling" },
+      {
+        "name": "Tailwind CSS",
+        "desc": "Utility-first CSS framework for rapid UI development"
+      },
+      { "name": "Shadcn UI", "desc": "Modern, accessible component library" },
+      { "name": "Ant Design", "desc": "Enterprise-grade UI components" },
+      {
+        "name": "Material UI",
+        "desc": "Google Material Design-based React components"
+      }
+    ]
+  }
+]
